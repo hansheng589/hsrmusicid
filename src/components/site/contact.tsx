@@ -5,9 +5,9 @@ import { ArrowUpRight, Instagram, Mail, Music2, Youtube } from "lucide-react";
 import { SectionHeading } from "./section-heading";
 
 const CONTACTS = [
-  { t: "Booking & Management", d: "booking@hsrmusicid.id" },
-  { t: "Kolaborasi & Label", d: "label@hsrmusicid.id" },
-  { t: "Media & Pers", d: "media@hsrmusicid.id" },
+  { t: "Booking & Management", d: "hsrmusicid@gmail.com" },
+  { t: "Kolaborasi & Label", d: "hsrmusicid@gmail.com" },
+  { t: "Media & Pers", d: "hsrmusicid@gmail.com" },
 ];
 
 const LINKS = [
