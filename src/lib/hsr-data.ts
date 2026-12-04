@@ -194,7 +194,7 @@ export const songs: Song[] = [
   { id: 23, title: "Sudahi Saja", meta: "Official MV · 2026", type: "mv", album: "Single", youtubeId: "P0h_Tp2im3o", scSlug: "sudahi-saja", url: "https://www.youtube.com/watch?v=P0h_Tp2im3o" },
   { id: 24, title: "Batas Waktu", meta: "Official MV · 2026", type: "mv", album: "Single", youtubeId: "84CTCcr0PcI", scSlug: "batas-waktu", url: "https://www.youtube.com/watch?v=84CTCcr0PcI" },
   { id: 25, title: "Tak Peduli", meta: "Official MV · 2026", type: "mv", album: "Single", youtubeId: "q1jDqox3FYE", scSlug: "tak-peduli", url: "https://www.youtube.com/watch?v=q1jDqox3FYE" },
-  { id: 26, title: "Sudahi Saja (Cover)", meta: "Cover · 2026", type: "single", album: "Single", youtubeId: "agFFRJvMLDI", scSlug: "sudahi-saja-cover", url: "https://www.youtube.com/watch?v=agFFRJvMLDI" },
+  { id: 26, title: "Sudahi Saja (Remastered)", meta: "Official MV · Remastered · 2026", type: "mv", album: "Single", youtubeId: "agFFRJvMLDI", scSlug: "sudahi-saja-remastered", url: "https://www.youtube.com/watch?v=agFFRJvMLDI" },
 ];
 
 export const platforms: Platform[] = [
