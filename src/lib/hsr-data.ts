@@ -227,11 +227,12 @@ export const genreTags: string[] = [
 ];
 
 export const navLinks = [
-  { label: "Tentang", href: "#tentang" },
-  { label: "Musik", href: "#musik" },
-  { label: "Album", href: "#album" },
-  { label: "Partner", href: "#partner" },
-  { label: "Kontak", href: "#kontak" },
+  { label: "Tentang", href: "/#tentang" },
+  { label: "Musik", href: "/#musik" },
+  { label: "Album", href: "/#album" },
+  { label: "Lirik", href: "/lirik" },
+  { label: "Partner", href: "/#partner" },
+  { label: "Kontak", href: "/#kontak" },
 ];
 
 /** Career milestones for the journey timeline. */

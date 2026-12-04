@@ -41,7 +41,7 @@ export function SiteNav() {
         className="mx-auto flex h-16 md:h-[76px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8"
       >
         {/* Brand */}
-        <a href="#" className="group flex items-center gap-3" aria-label="HSRmusicID — beranda">
+        <a href="/" className="group flex items-center gap-3" aria-label="HSRmusicID — beranda">
           <span className="relative grid h-10 w-10 place-items-center overflow-hidden rounded-xl bg-gradient-to-br from-gold to-ember shadow-lg shadow-gold/25 transition-transform duration-500 group-hover:rotate-[10deg]">
             <span className="font-display text-base font-extrabold text-primary-foreground">H</span>
             <span className="absolute inset-0 rounded-xl ring-1 ring-inset ring-white/20" />
