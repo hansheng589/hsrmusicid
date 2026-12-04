@@ -59,6 +59,11 @@ export const metadata: Metadata = {
     },
   },
   authors: [{ name: "HSRmusicID" }],
+  icons: {
+    icon: "/logo.svg",
+    shortcut: "/logo.svg",
+    apple: "/logo.svg",
+  },
   openGraph: {
     title: "HSRmusicID — Official Artist Site",
     description:
