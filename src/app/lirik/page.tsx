@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "Lirik Lagu HSRmusicID",
   description:
     "Kumpulan lirik lagu HSRmusicID — lirik lengkap lagu galau Indonesia, pop ballad, dan folk-akustik.",
-  alternates: { canonical: "https://hsrmusic.my.id/lirik/" },
+  alternates: { canonical: "https://hsrmusic.my.id/lirik" },
 };
 
 const GROUP_ORDER = ["Sisi Lelaki", "Sisi Wanita", "Cerita Kita", "Single", "Lainnya"];
